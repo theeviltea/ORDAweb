@@ -153,6 +153,41 @@ export function HeaderView(props: { active?: string }) {
                   2
                 </span>
               </Link>
+              <Link
+                style={{
+                  position: 'relative',
+                  width: '40px',
+                  height: '40px',
+                  borderRadius: '50%',
+                  background: '#F2F6FA',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+                href="/messages"
+                aria-label="Сообщения, 3 непрочитанных"
+              >
+                <Icon name="bubble-chat" size={20} weight={1.6} color="#172A51" />
+                <span
+                  style={{
+                    position: 'absolute',
+                    right: '-2px',
+                    top: '-2px',
+                    minWidth: '18px',
+                    height: '18px',
+                    borderRadius: '9px',
+                    background: '#129ED9',
+                    color: '#FFFFFF',
+                    fontSize: '11px',
+                    fontWeight: '700',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  3
+                </span>
+              </Link>
               <span style={{ position: 'relative' }}>
                 <button
                   style={{
@@ -364,6 +399,27 @@ export function HeaderView(props: { active?: string }) {
                                 {n.hasImg && (
                                   <>
                                     <img style={{ width: `${n.imgW}px`, height: '26px', objectFit: 'contain' }} src={n.img} alt="" />
+                                  </>
+                                )}
+                                {n.isAv && (
+                                  <>
+                                    <span
+                                      style={{
+                                        width: '40px',
+                                        height: '40px',
+                                        borderRadius: '12px',
+                                        background: n.avBg,
+                                        color: n.avFg,
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                        fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                                        fontSize: '18px',
+                                        fontWeight: '600',
+                                      }}
+                                    >
+                                      {n.avI}
+                                    </span>
                                   </>
                                 )}
                                 {n.noImg && (

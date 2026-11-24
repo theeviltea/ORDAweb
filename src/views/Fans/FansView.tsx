@@ -588,6 +588,340 @@ export function FansView(props: {}) {
             background: '#FFFFFF',
             padding: '56px 0',
           }}
+          aria-label="Сообщество"
+        >
+          <div
+            style={{
+              position: 'relative',
+              width: '100%',
+              maxWidth: '1280px',
+              margin: '0 auto',
+              padding: '0 40px',
+              boxSizing: 'border-box',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '28px',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '16px', flexWrap: 'wrap' }}>
+              <span style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <h2
+                  style={{
+                    margin: '0',
+                    fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                    fontSize: '48px',
+                    fontWeight: '600',
+                    lineHeight: '1',
+                    textTransform: 'uppercase',
+                  }}
+                >
+                  Сообщество
+                </h2>
+                <span style={{ fontSize: '18px', color: '#5B6B8C' }}>Друзья с трибуны, личные сообщения и форум болельщиков</span>
+              </span>
+            </div>
+            <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
+              <Link
+                style={{
+                  position: 'relative',
+                  overflow: 'hidden',
+                  flex: '1 1 320px',
+                  minHeight: '240px',
+                  padding: '28px',
+                  borderRadius: '28px',
+                  background: '#F2F6FA',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '10px',
+                  textDecoration: 'none',
+                }}
+                href="/fans/friends"
+              >
+                <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                  <span
+                    style={{
+                      fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                      fontSize: '32px',
+                      fontWeight: '600',
+                      lineHeight: '1',
+                      textTransform: 'uppercase',
+                      color: '#172A51',
+                    }}
+                  >
+                    Друзья
+                  </span>
+                  <span
+                    style={{
+                      height: '28px',
+                      padding: '0 12px',
+                      borderRadius: '14px',
+                      background: '#E30512',
+                      color: '#FFFFFF',
+                      fontSize: '14px',
+                      fontWeight: '700',
+                      display: 'flex',
+                      alignItems: 'center',
+                    }}
+                  >
+                    +2 заявки
+                  </span>
+                </span>
+                <span style={{ fontSize: '16px', color: '#5B6B8C' }}>24 друга · 2 сейчас в сети</span>
+                <span style={{ marginTop: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                  <span style={{ display: 'flex' }}>
+                    <span style={{ marginLeft: '0px', borderRadius: '50%', border: '3px solid #FFFFFF', display: 'inline-flex' }}>
+                      <span style={{ position: 'relative', flexShrink: '0', width: '48px', height: '48px', display: 'inline-flex' }}>
+                        <span
+                          style={{
+                            width: '48px',
+                            height: '48px',
+                            borderRadius: '50%',
+                            overflow: 'hidden',
+                            background: '#FDE6E7',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                        >
+                          <span
+                            style={{ fontFamily: "'SO Sporty', 'Oswald', sans-serif", fontSize: '20px', fontWeight: '600', lineHeight: '1', color: '#B0263A' }}
+                          >
+                            А
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                    <span style={{ marginLeft: '-12px', borderRadius: '50%', border: '3px solid #FFFFFF', display: 'inline-flex' }}>
+                      <span style={{ position: 'relative', flexShrink: '0', width: '48px', height: '48px', display: 'inline-flex' }}>
+                        <span
+                          style={{
+                            width: '48px',
+                            height: '48px',
+                            borderRadius: '50%',
+                            overflow: 'hidden',
+                            background: '#E3F6EC',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                        >
+                          <span
+                            style={{ fontFamily: "'SO Sporty', 'Oswald', sans-serif", fontSize: '20px', fontWeight: '600', lineHeight: '1', color: '#14804A' }}
+                          >
+                            Т
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                    <span style={{ marginLeft: '-12px', borderRadius: '50%', border: '3px solid #FFFFFF', display: 'inline-flex' }}>
+                      <span style={{ position: 'relative', flexShrink: '0', width: '48px', height: '48px', display: 'inline-flex' }}>
+                        <span
+                          style={{
+                            width: '48px',
+                            height: '48px',
+                            borderRadius: '50%',
+                            overflow: 'hidden',
+                            background: '#E7F5FB',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                        >
+                          <span
+                            style={{ fontFamily: "'SO Sporty', 'Oswald', sans-serif", fontSize: '20px', fontWeight: '600', lineHeight: '1', color: '#0B7DB0' }}
+                          >
+                            Е
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                    <span style={{ marginLeft: '-12px', borderRadius: '50%', border: '3px solid #FFFFFF', display: 'inline-flex' }}>
+                      <span style={{ position: 'relative', flexShrink: '0', width: '48px', height: '48px', display: 'inline-flex' }}>
+                        <span
+                          style={{
+                            width: '48px',
+                            height: '48px',
+                            borderRadius: '50%',
+                            overflow: 'hidden',
+                            background: '#EEF3F8',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                        >
+                          <span
+                            style={{ fontFamily: "'SO Sporty', 'Oswald', sans-serif", fontSize: '20px', fontWeight: '600', lineHeight: '1', color: '#5B6B8C' }}
+                          >
+                            С
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </span>
+                  <Icon name="arrow-right-01" size={28} weight={2} color="#172A51" />
+                </span>
+              </Link>
+              <Link
+                style={{
+                  position: 'relative',
+                  overflow: 'hidden',
+                  flex: '1 1 320px',
+                  minHeight: '240px',
+                  padding: '28px',
+                  borderRadius: '28px',
+                  background: '#E7F5FB',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '10px',
+                  textDecoration: 'none',
+                }}
+                href="/messages"
+              >
+                <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                  <span
+                    style={{
+                      fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                      fontSize: '32px',
+                      fontWeight: '600',
+                      lineHeight: '1',
+                      textTransform: 'uppercase',
+                      color: '#172A51',
+                    }}
+                  >
+                    Сообщения
+                  </span>
+                  <span
+                    style={{
+                      height: '28px',
+                      padding: '0 12px',
+                      borderRadius: '14px',
+                      background: '#129ED9',
+                      color: '#FFFFFF',
+                      fontSize: '14px',
+                      fontWeight: '700',
+                      display: 'flex',
+                      alignItems: 'center',
+                    }}
+                  >
+                    3 новых
+                  </span>
+                </span>
+                <span style={{ fontSize: '16px', color: '#5B6B8C' }}>Договаривайтесь о матчах прямо в ORDA</span>
+                <span
+                  style={{
+                    marginTop: 'auto',
+                    padding: '12px 14px',
+                    borderRadius: '18px',
+                    background: '#FFFFFF',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '10px',
+                    color: '#172A51',
+                  }}
+                >
+                  <span style={{ position: 'relative', flexShrink: '0', width: '40px', height: '40px', display: 'inline-flex' }}>
+                    <span
+                      style={{
+                        width: '40px',
+                        height: '40px',
+                        borderRadius: '50%',
+                        overflow: 'hidden',
+                        background: '#E3F6EC',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      <span style={{ fontFamily: "'SO Sporty', 'Oswald', sans-serif", fontSize: '17px', fontWeight: '600', lineHeight: '1', color: '#14804A' }}>
+                        Т
+                      </span>
+                    </span>
+                    <span
+                      style={{
+                        position: 'absolute',
+                        right: '0',
+                        bottom: '0',
+                        width: '10px',
+                        height: '10px',
+                        borderRadius: '50%',
+                        background: '#1DB45A',
+                        border: '2px solid #FFFFFF',
+                        boxSizing: 'border-box',
+                      }}
+                      aria-label="в сети"
+                    />
+                  </span>
+                  <span style={{ display: 'flex', flexDirection: 'column' }}>
+                    <b style={{ fontSize: '15px' }}>Тимур А.</b>
+                    <span style={{ fontSize: '14px', color: '#5B6B8C' }}>Встречаемся у входа «Юг» в 18:00?</span>
+                  </span>
+                </span>
+              </Link>
+              <Link
+                style={{
+                  position: 'relative',
+                  overflow: 'hidden',
+                  flex: '1 1 320px',
+                  minHeight: '240px',
+                  padding: '28px',
+                  borderRadius: '28px',
+                  background: 'linear-gradient(150deg, #172A51 0%, #0B3A6B 70%, #0B7DB0 140%)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '10px',
+                  textDecoration: 'none',
+                }}
+                href="/fans/forum"
+              >
+                <Star w={140} h={140} fill="rgba(18, 158, 217, 0.3)" style={{ position: 'absolute', right: '-40px', bottom: '-40px' }} keepRatio />
+                <span
+                  style={{
+                    position: 'relative',
+                    fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                    fontSize: '32px',
+                    fontWeight: '600',
+                    lineHeight: '1',
+                    textTransform: 'uppercase',
+                    color: '#FFFFFF',
+                  }}
+                >
+                  Форум
+                </span>
+                <span style={{ position: 'relative', fontSize: '16px', color: '#CFE3F2' }}>6 разделов · 208 тем · 128 онлайн</span>
+                <span
+                  style={{
+                    position: 'relative',
+                    marginTop: 'auto',
+                    padding: '12px 14px',
+                    borderRadius: '18px',
+                    background: 'rgba(255,255,255,0.12)',
+                    color: '#FFFFFF',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '4px',
+                  }}
+                >
+                  <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12px', fontWeight: '700' }}>
+                    <span style={{ height: '20px', padding: '0 7px', borderRadius: '6px', background: '#E30512', display: 'flex', alignItems: 'center' }}>
+                      LIVE 67′
+                    </span>
+                    Матч-центр
+                  </span>
+                  <b style={{ fontSize: '16px' }}>ORDA 1 : 0 Кайрат — обсуждаем</b>
+                </span>
+              </Link>
+            </div>
+          </div>
+        </section>
+        <section
+          style={{
+            position: 'relative',
+            margin: '0 max(24px, calc((100% - 1280px) / 2)) 40px',
+            borderRadius: '32px',
+            overflow: 'hidden',
+            background: '#FFFFFF',
+            padding: '56px 0',
+          }}
           aria-label="Опрос и прогноз"
         >
           <div
@@ -1860,6 +2194,7 @@ export function FansView(props: {}) {
             </div>
           </div>
         </section>
+        <div style={{ position: 'absolute', right: '32px', top: '790px', zIndex: '30' }} />
       </div>
     </>
   );

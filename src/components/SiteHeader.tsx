@@ -17,6 +17,7 @@ const sections: [string, string][] = [
   ['/checkout', 'shop'],
   ['/legal', 'none'],
   ['/message', 'none'],
+  ['/messages', 'none'],
 ];
 
 export function SiteHeader() {

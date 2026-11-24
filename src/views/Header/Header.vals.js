@@ -24,6 +24,33 @@ export function vals(self) {
   const coin = blob('6ac67cb63f6032b91fdcf04bb39e891d');
   const all = [
     {
+      id: 'req',
+      k: 'social',
+      av: ['А', '#FDE6E7', '#B0263A'],
+      title: 'Аружан Сейткали хочет добавить вас в друзья',
+      text: '3 общих друга · Фан-сектор «Юг»',
+      meta: '5 мин назад · Друзья',
+      href: 'WebFanProfileIncoming.dc.html',
+    },
+    {
+      id: 'msg',
+      k: 'social',
+      av: ['Т', '#E3F6EC', '#14804A'],
+      title: 'Тимур Абдрахманов',
+      text: 'Встречаемся у входа «Юг» в 18:00?',
+      meta: '10 мин назад · Сообщения',
+      href: 'WebMessages.dc.html',
+    },
+    {
+      id: 'forum',
+      k: 'social',
+      icon: 'bubble-chat',
+      title: 'Ерлан ответил в вашей теме',
+      text: '«Кто был лучшим на поле…»: Эвертон, без вариантов',
+      meta: '1 час назад · Форум',
+      href: 'WebForumThread.dc.html',
+    },
+    {
       id: 'champ',
       k: 'club',
       img: crest,
@@ -92,7 +119,7 @@ export function vals(self) {
   ];
   const isRead = (n) => read[n.id] ?? !!n.readInit;
   const unread = all.filter((n) => !isRead(n)).length;
-  const labels = { all: 'Все', match: 'Матчи', club: 'Клуб', shop: 'Магазин' };
+  const labels = { all: 'Все', social: 'Друзья', match: 'Матчи', club: 'Клуб', shop: 'Магазин' };
   const notes = all
     .filter((n) => chip === 'all' || n.k === chip)
     .map((n) => {
@@ -104,11 +131,15 @@ export function vals(self) {
         weight: r ? 500 : 700,
         rowBg: r ? '#FFFFFF' : '#F5FAFD',
         hasImg: !!n.img,
-        noImg: !n.img,
+        noImg: !n.img && !n.av,
+        isAv: !!n.av,
+        avI: n.av ? n.av[0] : '',
+        avBg: n.av ? n.av[1] : '',
+        avFg: n.av ? n.av[2] : '',
         img: n.img || '',
         imgW: isCrest ? 22 : 26,
         icon: n.icon || 'notification-01',
-        tile: isCrest ? '#FFFFFF' : r ? '#F2F6FA' : '#E7F5FB',
+        tile: n.av ? 'transparent' : isCrest ? '#FFFFFF' : r ? '#F2F6FA' : '#E7F5FB',
         tileBorder: isCrest ? '1px solid #DCE3EE' : '0',
         iconColor: r ? '#5B6B8C' : '#129ED9',
         read: () => self.setState({ read: { ...read, [n.id]: true }, open: false }),

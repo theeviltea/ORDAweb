@@ -34,6 +34,10 @@ ROUTE = {
  'WebInteractive': '/fans/interactive', 'WebPhotoWall': '/fans/interactive/photo', 'WebHalftimeScore': '/fans/interactive/score', 'WebHalftimeDraw': '/fans/interactive/draw',
  'WebBroadcast': '/message/champions', 'WebBroadcastPlain': '/message/stadium-closed', 'Broadcast': '/message/champions', 'BroadcastPlain': '/message/stadium-closed',
  'PhotoWall': '/fans/interactive/photo', 'HalftimeScore': '/fans/interactive/score', 'HalftimeDraw': '/fans/interactive/draw',
+ 'WebFriends': '/fans/friends', 'Friends': '/fans/friends', 'FriendsFind': '/fans/friends', 'WebFanProfile': '/fans/fan', 'FanProfile': '/fans/fan', 'WebFanProfileIncoming': '/fans/fan/request', 'FanProfileIncoming': '/fans/fan/request',
+ 'WebFanProfileFriend': '/fans/fan/friend', 'FanProfileFriend': '/fans/fan/friend', 'WebMessages': '/messages', 'WebMessagesEmpty': '/messages', 'Chat': '/messages', 'ChatNew': '/messages', 'Chats': '/messages',
+ 'WebForum': '/fans/forum', 'Forum': '/fans/forum', 'ForumCategory': '/fans/forum', 'WebForumThread': '/fans/forum/thread', 'ForumThread': '/fans/forum/thread', 'WebForumNew': '/fans/forum/new', 'ForumNew': '/fans/forum/new', 'WebForumNewSent': '/fans/forum/new/sent',
+ 'WebAI': '/#ai', 'AIChat': '/#ai',
 }
 SVG_ATTR = {'viewbox': 'viewBox', 'preserveaspectratio': 'preserveAspectRatio', 'fill-opacity': 'fillOpacity', 'stroke-width': 'strokeWidth', 'stroke-linecap': 'strokeLinecap',
             'stroke-linejoin': 'strokeLinejoin', 'fill-rule': 'fillRule', 'clip-rule': 'clipRule', 'xmlns': None, 'stop-color': 'stopColor', 'gradientunits': 'gradientUnits',
@@ -270,4 +274,9 @@ def h_drop(a, e):
     return ''
 
 
-COMMON = {'Icon': h_icon, 'PlayerCard': h_player, 'WebHeader': h_drop, 'WebFooter': h_drop}
+def h_fancard(a, e):
+    e.uses.add('FanCard')
+    return f'<FanCardInnerView fan="{a.get("fan", "ali")}" rel="{a.get("rel", "none")}" />'
+
+
+COMMON = {'Icon': h_icon, 'PlayerCard': h_player, 'WebHeader': h_drop, 'WebFooter': h_drop, 'AIFab': h_drop, 'FanCard': h_fancard}

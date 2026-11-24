@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { SiteHeader } from '@/components/SiteHeader';
 import { FooterView } from '@/views/Footer/FooterView';
+import { AiAssistant } from '@/components/AiAssistant';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main>{children}</main>
         <FooterView />
+        <AiAssistant />
       </body>
     </html>
   );

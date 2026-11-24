@@ -31,6 +31,16 @@ import { InteractiveView } from '@/views/Interactive/InteractiveView';
 import { PhotoWallView } from '@/views/PhotoWall/PhotoWallView';
 import { HalftimeScoreView } from '@/views/HalftimeScore/HalftimeScoreView';
 import { HalftimeDrawView } from '@/views/HalftimeDraw/HalftimeDrawView';
+import { FriendsView } from '@/views/Friends/FriendsView';
+import { FanProfileView } from '@/views/FanProfile/FanProfileView';
+import { FanProfileIncomingView } from '@/views/FanProfileIncoming/FanProfileIncomingView';
+import { FanProfileFriendView } from '@/views/FanProfileFriend/FanProfileFriendView';
+import { MessagesView } from '@/views/Messages/MessagesView';
+import { ForumView } from '@/views/Forum/ForumView';
+import { ForumThreadView } from '@/views/ForumThread/ForumThreadView';
+import { ForumNewView } from '@/views/ForumNew/ForumNewView';
+import { ForumNewSentView } from '@/views/ForumNewSent/ForumNewSentView';
+import { AiAssistant } from '@/components/AiAssistant';
 
 const pages: Record<string, [string, () => JSX.Element]> = {
   '/': [
@@ -68,6 +78,15 @@ const pages: Record<string, [string, () => JSX.Element]> = {
   '/fans/interactive/photo': ['Фото на табло', () => <PhotoWallView />],
   '/fans/interactive/score': ['Счёт перерыва', () => <HalftimeScoreView />],
   '/fans/interactive/draw': ['Розыгрыш в перерыве', () => <HalftimeDrawView />],
+  '/fans/friends': ['Друзья', () => <FriendsView />],
+  '/fans/fan': ['Профиль болельщика', () => <FanProfileView />],
+  '/fans/fan/request': ['Профиль болельщика', () => <FanProfileIncomingView />],
+  '/fans/fan/friend': ['Профиль друга', () => <FanProfileFriendView />],
+  '/messages': ['Сообщения', () => <MessagesView />],
+  '/fans/forum': ['Форум', () => <ForumView />],
+  '/fans/forum/thread': ['Обсуждение', () => <ForumThreadView />],
+  '/fans/forum/new': ['Новая тема', () => <ForumNewView />],
+  '/fans/forum/new/sent': ['Тема на проверке', () => <ForumNewSentView />],
 };
 // Прямые ссылки на разделы: <ссылка артефакта>#team, #matches, #product …
 const tokens: Record<string, string> = {
@@ -84,6 +103,9 @@ const tokens: Record<string, string> = {
   checkout: '/checkout',
   interactive: '/fans/interactive',
   message: '/message/champions',
+  friends: '/fans/friends',
+  messages: '/messages',
+  forum: '/fans/forum',
 };
 
 function App() {
@@ -98,6 +120,7 @@ function App() {
       <SiteHeader />
       <main key={path}>{render()}</main>
       <FooterView />
+      <AiAssistant />
     </>
   );
 }

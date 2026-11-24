@@ -36,6 +36,15 @@ PAGES = [
     ('WebCheckout', 'Checkout', 'checkout', 'Оформление заказа', 'Оформление и оплата заказа в клубном магазине.'),
     ('WebCheckoutTickets', 'CheckoutTickets', 'checkout/tickets', 'Оплата билетов', 'Оформление и оплата билетов на матч.'),
     ('WebCheckoutPaid', 'CheckoutPaid', 'checkout/paid', 'Оплата прошла', 'Заказ оплачен.'),
+    ('WebFriends', 'Friends', 'fans/friends', 'Друзья', 'Друзья с трибуны: заявки, поиск болельщиков и рекомендации.'),
+    ('WebFanProfile', 'FanProfile', 'fans/fan', 'Аружан Сейткали', 'Профиль болельщика ORDA.'),
+    ('WebFanProfileIncoming', 'FanProfileIncoming', 'fans/fan/request', 'Аружан Сейткали', 'Профиль болельщика ORDA: заявка в друзья.'),
+    ('WebFanProfileFriend', 'FanProfileFriend', 'fans/fan/friend', 'Аружан Сейткали', 'Профиль друга ORDA.'),
+    ('WebMessages', 'Messages', 'messages', 'Сообщения', 'Личные сообщения с друзьями.'),
+    ('WebForum', 'Forum', 'fans/forum', 'Форум', 'Форум болельщиков ORDA: матчи, трансферы, выезды и фан-культура.'),
+    ('WebForumThread', 'ForumThread', 'fans/forum/thread', 'Кто был лучшим на поле против «Кайрата»?', 'Обсуждение на форуме болельщиков ORDA.'),
+    ('WebForumNew', 'ForumNew', 'fans/forum/new', 'Новая тема', 'Создайте тему на форуме болельщиков.'),
+    ('WebForumNewSent', 'ForumNewSent', 'fans/forum/new/sent', 'Тема на проверке', 'Тема отправлена модератору.'),
 ]
 
 
@@ -89,6 +98,7 @@ def view_tsx(name, body, uses, css_file, client=True, props_type='{}', extra_imp
     if 'Icon' in uses: imp.append("import { Icon } from '@/components/Icon';")
     if 'Star' in uses: imp.append("import { Star } from '@/components/Star';")
     if 'PlayerCard' in uses: imp.append("import { PlayerCard } from '@/components/PlayerCard';")
+    if 'FanCard' in uses: imp.append("import { FanCardInnerView } from '@/views/FanCardInner/FanCardInnerView';")
     imp.append("import { useDC } from '@/lib/dc';")
     imp.append(f"import {{ vals, tick }} from './{name}.vals';")
     if css_file: imp.append(f"import './{name}.css';")
@@ -137,6 +147,7 @@ def gen_comp(board, name, props_type):
     open(f'{d}/{name}View.tsx', 'w').write(view_tsx(name, body, uses, bool(css), props_type=props_type))
 
 gen_comp('PlayerCard', 'PlayerCardInner', '{ person?: unknown }')
+gen_comp('FanCard', 'FanCardInner', '{ fan?: string; rel?: string }')
 gen_comp('WebHeader', 'Header', '{ active?: string }')
 gen_comp('WebFooter', 'Footer', '{}')
 
