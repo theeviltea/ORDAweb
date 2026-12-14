@@ -3333,7 +3333,6 @@ export function HomeView(props: {}) {
                     boxSizing: 'border-box',
                     padding: '20px 16px 18px',
                     borderRadius: '20px',
-                    background: '#FFFFFF',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
@@ -3360,11 +3359,7 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span
-                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
-                  >
-                    Генеральный спонсор
-                  </span>
+                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#8E9BB5', textAlign: 'center' }}>Генеральный спонсор</span>
                 </Link>
                 <Link
                   style={{
@@ -3373,7 +3368,6 @@ export function HomeView(props: {}) {
                     boxSizing: 'border-box',
                     padding: '20px 16px 18px',
                     borderRadius: '20px',
-                    background: '#FFFFFF',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
@@ -3395,11 +3389,7 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span
-                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
-                  >
-                    Официальный авиаперевозчик
-                  </span>
+                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#8E9BB5', textAlign: 'center' }}>Официальный авиаперевозчик</span>
                 </Link>
                 <Link
                   style={{
@@ -3408,7 +3398,6 @@ export function HomeView(props: {}) {
                     boxSizing: 'border-box',
                     padding: '20px 16px 18px',
                     borderRadius: '20px',
-                    background: '#FFFFFF',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
@@ -3435,11 +3424,7 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span
-                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
-                  >
-                    Титульный спонсор
-                  </span>
+                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#8E9BB5', textAlign: 'center' }}>Титульный спонсор</span>
                 </Link>
               </div>
             </div>
