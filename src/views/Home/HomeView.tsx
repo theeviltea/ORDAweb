@@ -3288,109 +3288,411 @@ export function HomeView(props: {}) {
               gap: '24px',
             }}
           >
-            <h2
-              style={{
-                margin: '0',
-                fontFamily: "'SO Sporty', 'Oswald', sans-serif",
-                fontSize: '40px',
-                fontWeight: '600',
-                lineHeight: '1',
-                textTransform: 'uppercase',
-                color: '#172A51',
-              }}
+            <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '16px', flexWrap: 'wrap' }}>
+              <h2
+                style={{
+                  margin: '0',
+                  fontFamily: "'SO Sporty', 'Oswald', sans-serif",
+                  fontSize: '40px',
+                  fontWeight: '600',
+                  lineHeight: '1',
+                  textTransform: 'uppercase',
+                  color: '#172A51',
+                }}
+              >
+                Партнёры клуба
+              </h2>
+              <span
+                style={{
+                  height: '32px',
+                  padding: '0 14px',
+                  borderRadius: '16px',
+                  background: '#E7F5FB',
+                  color: '#0B7DB0',
+                  fontSize: '14px',
+                  fontWeight: '700',
+                  display: 'flex',
+                  alignItems: 'center',
+                }}
+              >
+                Сезон 2026/2027
+              </span>
+            </div>
+            <div
+              style={{ padding: '24px', borderRadius: '24px', background: '#F2F6FA', display: 'flex', flexDirection: 'column', gap: '8px' }}
+              className="pt-panel"
             >
-              Партнёры клуба
-            </h2>
-            <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
-              <Link
-                style={{
-                  position: 'relative',
-                  overflow: 'hidden',
-                  flex: '1 1 0',
-                  height: '128px',
-                  borderRadius: '20px',
-                  background: '#F2F6FA',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textDecoration: 'none',
-                  minWidth: '0',
-                }}
-                href="/"
-                aria-label="Integra Construction"
-              >
-                <Star w={64} h={64} fill="#DCEEF8" style={{ position: 'absolute', right: '-20px', top: '-20px' }} keepRatio />
-                <img
-                  style={{ position: 'relative', maxWidth: '60%', maxHeight: '60px', objectFit: 'contain' }}
-                  src={asset('/img/sponsor-integra.png')}
-                  alt="Integra Construction"
-                />
-              </Link>
-              <Link
-                style={{
-                  flex: '1 1 0',
-                  height: '128px',
-                  boxSizing: 'border-box',
-                  padding: '20px',
-                  borderRadius: '20px',
-                  background: '#F2F6FA',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textDecoration: 'none',
-                  minWidth: '0',
-                }}
-                href="/"
-                aria-label="ERG"
-              >
-                <img
-                  style={{ maxWidth: '100%', maxHeight: '72px', objectFit: 'contain', mixBlendMode: 'multiply' }}
-                  src={asset('/img/sponsor-erg.png')}
-                  alt="ERG"
-                />
-              </Link>
-              <Link
-                style={{
-                  flex: '1 1 0',
-                  height: '128px',
-                  boxSizing: 'border-box',
-                  padding: '20px',
-                  borderRadius: '20px',
-                  background: '#F2F6FA',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textDecoration: 'none',
-                  minWidth: '0',
-                }}
-                href="/"
-                aria-label="Евразия — страхование жизни"
-              >
-                <img
-                  style={{ maxWidth: '100%', maxHeight: '52px', objectFit: 'contain' }}
-                  src={asset('/img/sponsor-eurasia.png')}
-                  alt="Евразия — страхование жизни"
-                />
-              </Link>
-              <Link
-                style={{
-                  flex: '1 1 0',
-                  height: '128px',
-                  boxSizing: 'border-box',
-                  padding: '20px',
-                  borderRadius: '20px',
-                  background: '#F2F6FA',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textDecoration: 'none',
-                  minWidth: '0',
-                }}
-                href="/"
-                aria-label="ALLOFF"
-              >
-                <img style={{ maxWidth: '70%', maxHeight: '34px', objectFit: 'contain' }} src={asset('/img/sponsor-alloff.png')} alt="ALLOFF" />
-              </Link>
+              <span style={{ padding: '0 6px', fontSize: '15px', color: '#5B6B8C' }}>Партнёры ФК «Ордабасы» сезона 2026/2027</span>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, minmax(0, 1fr))', gap: '8px' }} className="pt-grid">
+                <Link
+                  style={{
+                    gridColumn: 'span 2',
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Integra Construction, Генеральный партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '72px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/integra.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '72px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/integra-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '700', color: '#0B7DB0', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+                    Генеральный партнёр
+                  </span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="ERG, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img style={{ maxWidth: '100%', height: '63px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/erg.png')} alt="" />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '63px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/erg-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Евразия — страхование жизни, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '38px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/eurasia.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '38px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/eurasia-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="ALLOFF, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '36px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/alloff.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '36px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/alloff-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Olimpbet, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '36px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/olimpbet.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '36px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/olimpbet-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Bank RBK, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img style={{ maxWidth: '100%', height: '53px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/rbk.png')} alt="" />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '53px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/rbk-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Qamalladin, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '49px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/qamalladin.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '49px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/qamalladin-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Федерация мототуризма и спорта, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img style={{ maxWidth: '100%', height: '70px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/fmt.png')} alt="" />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '70px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/fmt-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="World Class Shymkent, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '46px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/worldclass.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '46px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/worldclass-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="City Hotel, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '45px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/cityhotel.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '45px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/cityhotel-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '150px',
+                    boxSizing: 'border-box',
+                    padding: '18px 14px 16px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '12px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell"
+                  aria-label="Esen, Партнёр"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img style={{ maxWidth: '100%', height: '36px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/esen.png')} alt="" />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '36px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/esen-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
+                </Link>
+              </div>
             </div>
           </div>
         </section>

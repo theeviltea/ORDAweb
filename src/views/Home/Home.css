@@ -88,3 +88,42 @@
 body {
   background: #172a51;
 } /*ask:page-end*/
+.pt-cell {
+  transition:
+    background 0.2s,
+    box-shadow 0.2s;
+}
+.pt-cell .pt-mono,
+.pt-cell .pt-color {
+  transition: opacity 0.2s;
+}
+.pt-cell .pt-color {
+  opacity: 0;
+}
+.pt-cell:hover {
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(23, 42, 81, 0.08);
+}
+.pt-cell:hover .pt-mono {
+  opacity: 0;
+}
+.pt-cell:hover .pt-color {
+  opacity: 1;
+}
+@media (max-width: 1100px) {
+  .pt-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 640px) {
+  .pt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .pt-cell {
+    height: 120px !important;
+    padding: 12px 6px !important;
+  }
+  .pt-panel {
+    padding: 14px 10px !important;
+  }
+}
