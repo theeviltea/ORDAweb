@@ -3319,67 +3319,154 @@ export function HomeView(props: {}) {
               </span>
             </div>
             <div
-              style={{ padding: '24px', borderRadius: '24px', background: '#F2F6FA', display: 'flex', flexDirection: 'column', gap: '8px' }}
+              style={{ padding: '24px', borderRadius: '24px', background: '#F2F6FA', display: 'flex', flexDirection: 'column', gap: '12px' }}
               className="pt-panel"
             >
-              <span style={{ padding: '0 6px', fontSize: '15px', color: '#5B6B8C' }}>Партнёры ФК «Ордабасы» сезона 2026/2027</span>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, minmax(0, 1fr))', gap: '8px' }} className="pt-grid">
+              <span style={{ padding: '0 6px', fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#5B6B8C' }}>
+                Спонсоры
+              </span>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '8px' }} className="pt-tops">
                 <Link
                   style={{
-                    gridColumn: 'span 2',
                     position: 'relative',
-                    height: '150px',
+                    height: '180px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '20px 16px 18px',
                     borderRadius: '20px',
+                    background: '#FFFFFF',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
+                    gap: '16px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Integra Construction, Генеральный партнёр"
+                  className="pt-cell pt-top"
+                  aria-label="Integra Construction, Генеральный спонсор"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
-                      style={{ maxWidth: '100%', height: '72px', objectFit: 'contain' }}
+                      style={{ maxWidth: '100%', height: '68px', objectFit: 'contain' }}
                       className="pt-mono"
                       src={asset('/img/partners/integra.png')}
                       alt=""
                     />
                     <img
-                      style={{ position: 'absolute', maxWidth: '100%', height: '72px', objectFit: 'contain' }}
+                      style={{ position: 'absolute', maxWidth: '100%', height: '68px', objectFit: 'contain' }}
                       className="pt-color"
                       src={asset('/img/partners/integra-color.png')}
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '700', color: '#0B7DB0', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
-                    Генеральный партнёр
+                  <span
+                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
+                  >
+                    Генеральный спонсор
                   </span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '180px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '20px 16px 18px',
                     borderRadius: '20px',
+                    background: '#FFFFFF',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
+                    gap: '16px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="ERG, Партнёр"
+                  className="pt-cell pt-top"
+                  aria-label="SCAT Airlines, Официальный авиаперевозчик"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img style={{ maxWidth: '100%', height: '44px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/scat.png')} alt="" />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '44px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/scat-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span
+                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
+                  >
+                    Официальный авиаперевозчик
+                  </span>
+                </Link>
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '180px',
+                    boxSizing: 'border-box',
+                    padding: '20px 16px 18px',
+                    borderRadius: '20px',
+                    background: '#FFFFFF',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '16px',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell pt-top"
+                  aria-label="Olimpbet, Титульный спонсор"
+                >
+                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <img
+                      style={{ maxWidth: '100%', height: '52px', objectFit: 'contain' }}
+                      className="pt-mono"
+                      src={asset('/img/partners/olimpbet.png')}
+                      alt=""
+                    />
+                    <img
+                      style={{ position: 'absolute', maxWidth: '100%', height: '52px', objectFit: 'contain' }}
+                      className="pt-color"
+                      src={asset('/img/partners/olimpbet-color.png')}
+                      alt=""
+                    />
+                  </span>
+                  <span
+                    style={{ fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0B7DB0', textAlign: 'center' }}
+                  >
+                    Титульный спонсор
+                  </span>
+                </Link>
+              </div>
+            </div>
+            <div
+              style={{ padding: '24px', borderRadius: '24px', background: '#F2F6FA', display: 'flex', flexDirection: 'column', gap: '12px' }}
+              className="pt-panel"
+            >
+              <span style={{ padding: '0 6px', fontSize: '13px', fontWeight: '700', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#5B6B8C' }}>
+                Партнёры
+              </span>
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px' }} className="pt-grid">
+                <Link
+                  style={{
+                    position: 'relative',
+                    height: '128px',
+                    boxSizing: 'border-box',
+                    padding: '16px 14px',
+                    borderRadius: '20px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textDecoration: 'none',
+                    minWidth: '0',
+                  }}
+                  href="/"
+                  className="pt-cell pt-small"
+                  aria-label="ERG"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img style={{ maxWidth: '100%', height: '63px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/erg.png')} alt="" />
@@ -3390,26 +3477,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Евразия — страхование жизни, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="Евразия — страхование жизни"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
@@ -3425,26 +3509,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="ALLOFF, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="ALLOFF"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
@@ -3460,61 +3541,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Olimpbet, Партнёр"
-                >
-                  <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <img
-                      style={{ maxWidth: '100%', height: '36px', objectFit: 'contain' }}
-                      className="pt-mono"
-                      src={asset('/img/partners/olimpbet.png')}
-                      alt=""
-                    />
-                    <img
-                      style={{ position: 'absolute', maxWidth: '100%', height: '36px', objectFit: 'contain' }}
-                      className="pt-color"
-                      src={asset('/img/partners/olimpbet-color.png')}
-                      alt=""
-                    />
-                  </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
-                </Link>
-                <Link
-                  style={{
-                    position: 'relative',
-                    height: '150px',
-                    boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
-                    borderRadius: '20px',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '12px',
-                    textDecoration: 'none',
-                    minWidth: '0',
-                  }}
-                  href="/"
-                  className="pt-cell"
-                  aria-label="Bank RBK, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="Bank RBK"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img style={{ maxWidth: '100%', height: '53px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/rbk.png')} alt="" />
@@ -3525,26 +3568,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Qamalladin, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="Qamalladin"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
@@ -3560,56 +3600,50 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Федерация мототуризма и спорта, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="Федерация мототуризма и спорта"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <img style={{ maxWidth: '100%', height: '70px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/fmt.png')} alt="" />
+                    <img style={{ maxWidth: '100%', height: '64px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/fmt.png')} alt="" />
                     <img
-                      style={{ position: 'absolute', maxWidth: '100%', height: '70px', objectFit: 'contain' }}
+                      style={{ position: 'absolute', maxWidth: '100%', height: '64px', objectFit: 'contain' }}
                       className="pt-color"
                       src={asset('/img/partners/fmt-color.png')}
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="World Class Shymkent, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="World Class Shymkent"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
@@ -3625,26 +3659,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="City Hotel, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="City Hotel"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img
@@ -3660,26 +3691,23 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
                 <Link
                   style={{
                     position: 'relative',
-                    height: '150px',
+                    height: '128px',
                     boxSizing: 'border-box',
-                    padding: '18px 14px 16px',
+                    padding: '16px 14px',
                     borderRadius: '20px',
                     display: 'flex',
-                    flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '12px',
                     textDecoration: 'none',
                     minWidth: '0',
                   }}
                   href="/"
-                  className="pt-cell"
-                  aria-label="Esen, Партнёр"
+                  className="pt-cell pt-small"
+                  aria-label="Esen"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <img style={{ maxWidth: '100%', height: '36px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/esen.png')} alt="" />
@@ -3690,7 +3718,6 @@ export function HomeView(props: {}) {
                       alt=""
                     />
                   </span>
-                  <span style={{ fontSize: '13px', fontWeight: '400', color: '#8E9BB5' }}>Партнёр</span>
                 </Link>
               </div>
             </div>
