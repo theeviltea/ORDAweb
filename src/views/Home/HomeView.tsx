@@ -3381,9 +3381,9 @@ export function HomeView(props: {}) {
                   aria-label="SCAT Airlines, Официальный авиаперевозчик"
                 >
                   <span style={{ position: 'relative', width: '100%', height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <img style={{ maxWidth: '100%', height: '44px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/scat.png')} alt="" />
+                    <img style={{ maxWidth: '100%', height: '60px', objectFit: 'contain' }} className="pt-mono" src={asset('/img/partners/scat.png')} alt="" />
                     <img
-                      style={{ position: 'absolute', maxWidth: '100%', height: '44px', objectFit: 'contain' }}
+                      style={{ position: 'absolute', maxWidth: '100%', height: '60px', objectFit: 'contain' }}
                       className="pt-color"
                       src={asset('/img/partners/scat-color.png')}
                       alt=""
